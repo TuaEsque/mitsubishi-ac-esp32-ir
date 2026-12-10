@@ -9,7 +9,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 1277.6)">
 <title>build&#45;status</title>
 <polygon fill="white" stroke="transparent" points="-21.6,21.6 -21.6,-1277.6 623.1,-1277.6 623.1,21.6 -21.6,21.6"/>
-<text text-anchor="middle" x="300.75" y="-1239.2" font-family="Helvetica,sans-Serif" font-size="16.00">Build order (status 5 Nov 2026)</text>
+<text text-anchor="middle" x="300.75" y="-1239.2" font-family="Helvetica,sans-Serif" font-size="16.00">Build order (status 10 Dec 2026)</text>
 <g id="clust1" class="cluster">
 <title>cluster_key</title>
 <path fill="white" stroke="#bbbbbb" d="M286.5,-1151C286.5,-1151 581.5,-1151 581.5,-1151 587.5,-1151 593.5,-1157 593.5,-1163 593.5,-1163 593.5,-1210 593.5,-1210 593.5,-1216 587.5,-1222 581.5,-1222 581.5,-1222 286.5,-1222 286.5,-1222 280.5,-1222 274.5,-1216 274.5,-1210 274.5,-1210 274.5,-1163 274.5,-1163 274.5,-1157 280.5,-1151 286.5,-1151"/>
@@ -216,10 +216,10 @@
 <!-- box -->
 <g id="node16" class="node">
 <title>box</title>
-<path fill="#ffe0b2" stroke="#e65100" stroke-width="2" d="M340,-44C340,-44 199,-44 199,-44 193,-44 187,-38 187,-32 187,-32 187,-12 187,-12 187,-6 193,0 199,0 199,0 340,0 340,0 346,0 352,-6 352,-12 352,-12 352,-32 352,-32 352,-38 346,-44 340,-44"/>
-<text text-anchor="middle" x="269.5" y="-31.2" font-family="Helvetica,sans-Serif" font-size="11.00">Enclosure (3D&#45;printed):</text>
-<text text-anchor="middle" x="269.5" y="-19.2" font-family="Helvetica,sans-Serif" font-size="11.00">2 LED holes → AC, receiver</text>
-<text text-anchor="middle" x="269.5" y="-7.2" font-family="Helvetica,sans-Serif" font-size="11.00">hole → room, USB slot</text>
+<path fill="#c8e6c9" stroke="#2e7d32" d="M352.5,-44C352.5,-44 186.5,-44 186.5,-44 180.5,-44 174.5,-38 174.5,-32 174.5,-32 174.5,-12 174.5,-12 174.5,-6 180.5,0 186.5,0 186.5,0 352.5,0 352.5,0 358.5,0 364.5,-6 364.5,-12 364.5,-12 364.5,-32 364.5,-32 364.5,-38 358.5,-44 352.5,-44"/>
+<text text-anchor="middle" x="269.5" y="-31.2" font-family="Helvetica,sans-Serif" font-size="11.00">Enclosure 3D&#45;printed,</text>
+<text text-anchor="middle" x="269.5" y="-19.2" font-family="Helvetica,sans-Serif" font-size="11.00">board fitted: LED window → AC,</text>
+<text text-anchor="middle" x="269.5" y="-7.2" font-family="Helvetica,sans-Serif" font-size="11.00">receiver hole, USB slot</text>
 </g>
 <!-- commission&#45;&gt;box -->
 <g id="edge14" class="edge">

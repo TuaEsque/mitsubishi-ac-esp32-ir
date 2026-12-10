@@ -11,7 +11,7 @@ This is the current reference for parts, wiring and the build. Superseded files 
 | Transistor | 2N2222A (from a multipack), pinout confirmed E-B-C by diode test (see below) |
 | LED stage | **Working on the breadboard (3 Nov 2026).** All power-off checks passed (A-B 36 ohm, base resistor 475 ohm, VIN-GND about 1.6 kohm). Loopback frames received; the AC responds from the mounting position; transistor stays cold |
 | Perfboard | **Soldered and commissioned (5 Nov 2026).** ESP32 in its sockets, Home Assistant controls the AC, receiver follows the real remote, physical remote still works |
-| Enclosure | **Modelled (12 Nov 2026), not printed yet.** Parametric build123d box in `enclosure/`: board on corner standoffs, LED window, USB slot, receiver hole in the lid. Check the measurements in enclosure/README.md and print fit_test.stl first |
+| Enclosure | **Printed and fitted (confirmed 10 Dec 2026).** Parametric build123d box in `enclosure/`: board on corner standoffs, LED window facing the AC, 15 × 8 mm USB slot, receiver hole in the end wall opposite the USB slot. See enclosure/README.md |
 | Solder | own reel: Sn-0.7Cu, 2% flux, 1 mm |
 | Tools | own: soldering iron, multimeter, drill, side cutters |
 
