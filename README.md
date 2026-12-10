@@ -190,7 +190,7 @@ recommended path: it does not create a Home Assistant device.
 
 ## Status of this work
 
-As of 2026-11-05: **built and commissioned.** Only the enclosure is left.
+As of 2026-12-10: **built, commissioned and boxed.** The build is complete.
 
 - `esphome/office-ac.yaml` is compiled and running on the ESP32 (ESPHome
   2026.10.1), and "Office AC" is a device in Home Assistant.
@@ -207,8 +207,9 @@ As of 2026-11-05: **built and commissioned.** Only the enclosure is left.
   Assistant control works, the receiver follows the real remote from where it is
   normally used, and the physical remote still controls the unit directly.
   `dump: all` is commented out on the board.
-- **Still to do:** the enclosure, planned as a 3D-printed box (separate
-  project). Size and hole positions are in `final-build-guide.md`.
+- **Enclosure:** printed from `enclosure/perfboard_box.py` and a good fit. The
+  board is screwed onto the corner standoffs and the controller has run in the
+  box since late November 2026. Details are in `enclosure/README.md`.
 - `homeassistant/office_ac.yaml` has been parsed as YAML but not loaded into
   Home Assistant.
 - The fallback PlatformIO firmware and Python tools are as described in

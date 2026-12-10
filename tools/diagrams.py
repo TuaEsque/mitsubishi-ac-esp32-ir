@@ -387,7 +387,7 @@ BUILD_STEPS = [
     ("layout", "Perfboard layout drawn\n(docs/diagrams/perfboard)", "done"),
     ("solder", "Soldered on perfboard,\nESP32 in sockets, powered", "done"),
     ("commission", "Commissioned: HA control,\nreceiver follows remote,\nphysical remote still works", "done"),
-    ("box", "Enclosure (3D-printed):\n2 LED holes → AC, receiver\nhole → room, USB slot", "next"),
+    ("box", "Enclosure 3D-printed,\nboard fitted: LED window → AC,\nreceiver hole, USB slot", "done"),
 ]
 STATUS_STYLE = {
     "done": {"fillcolor": "#c8e6c9", "color": "#2e7d32"},
@@ -399,7 +399,7 @@ STATUS_STYLE = {
 
 def build_status(out_dir: Path) -> list[Path]:
     g = _new_graph("build-status", rankdir="TB")
-    g.attr(label="Build order (status 5 Nov 2026)", labelloc="t", fontsize="16")
+    g.attr(label="Build order (status 10 Dec 2026)", labelloc="t", fontsize="16")
 
     ids = [step_id for step_id, _, status in BUILD_STEPS if status != "optional"]
     for step_id, text, status in BUILD_STEPS:
